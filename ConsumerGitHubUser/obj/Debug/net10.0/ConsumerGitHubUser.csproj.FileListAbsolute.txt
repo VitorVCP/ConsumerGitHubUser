@@ -1,0 +1,17 @@
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\bin\Debug\net10.0\ConsumerGitHubUser.exe
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\bin\Debug\net10.0\ConsumerGitHubUser.deps.json
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\bin\Debug\net10.0\ConsumerGitHubUser.runtimeconfig.json
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\bin\Debug\net10.0\ConsumerGitHubUser.dll
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\bin\Debug\net10.0\ConsumerGitHubUser.pdb
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\ConsumerGitHubUser.csproj.AssemblyReference.cache
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\ConsumerGitHubUser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\ConsumerGitHubUser.AssemblyInfoInputs.cache
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\ConsumerGitHubUser.AssemblyInfo.cs
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\ConsumerGitHubUser.csproj.CoreCompileInputs.cache
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\Consumer.15BF259F.Up2Date
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\ConsumerGitHubUser.dll
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\refint\ConsumerGitHubUser.dll
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\ConsumerGitHubUser.pdb
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\ConsumerGitHubUser.genruntimeconfig.cache
+C:\Users\vitor\OneDrive\aprender\Daniel\ConsumerGitHubUser\obj\Debug\net10.0\ref\ConsumerGitHubUser.dll
